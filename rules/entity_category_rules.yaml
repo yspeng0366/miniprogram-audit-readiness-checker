@@ -1,0 +1,58 @@
+# NOTE: All values below are EXAMPLES ONLY.
+# They do not constitute legal advice.
+# Must be replaced with current, verified platform rules before production use.
+
+entity_types:
+  - individual
+  - enterprise
+
+categories:
+  tools_image_processing:
+    allowed_entities:
+      - individual
+      - enterprise
+    requires_qualification: false
+    notes: "General image processing tools."
+    
+  ai_image_generation:
+    allowed_entities:
+      - enterprise
+    requires_qualification: false
+    notes: "Deep synthesis AI image generation."
+    
+  ai_qa:
+    allowed_entities:
+      - enterprise
+    requires_qualification: false
+    notes: "AI Q&A services."
+    
+  ai_face_swap_video:
+    allowed_entities:
+      - enterprise
+    requires_qualification: false
+    notes: "AI face-swap video generation."
+    
+  e_commerce:
+    allowed_entities:
+      - enterprise
+    requires_qualification: false
+    notes: "E-commerce features."
+    
+  social:
+    allowed_entities:
+      - enterprise
+    requires_qualification: false
+    notes: "Social interaction features."
+    
+  education:
+    allowed_entities:
+      - individual
+      - enterprise
+    requires_qualification: false
+    notes: "Education and learning features."
+    
+  health:
+    allowed_entities:
+      - enterprise
+    requires_qualification: true
+    notes: "Health-related features require extra qualification."

@@ -1,0 +1,17 @@
+# *** ALL VALUES ARE EXAMPLES ONLY - replace before use ***
+# This file demonstrates the expected configuration structure.
+
+entity_type: individual # Example value
+category: tools_image_processing # Example value
+
+features:
+  - "图片处理" # Example feature description
+
+privacy_manifest:
+  info_types:
+    - "相册（仅写入）"
+  purposes:
+    - "保存生成的图片到相册"
+  contact: "example@example.com"
+  change_notice: "小程序内弹窗"
+  storage_period: "90 days"

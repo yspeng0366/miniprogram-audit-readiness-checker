@@ -1,0 +1,30 @@
+# NOTE: All values below are EXAMPLES ONLY.
+# Keywords are illustrative.
+# Must be replaced/expanded with current, verified platform rules before production use.
+
+keywords:
+  ai_qa:
+    - "ai问答"
+    - "AI问答"
+    - "ai qa"
+    - "ai问答助手"
+    - "智能问答"
+  ai_face_swap_video:
+    - "ai换脸"
+    - "AI换脸"
+    - "face swap"
+    - "ai换脸视频"
+  ai_painting:
+    - "ai绘画"
+    - "AI绘画"
+    - "ai生图"
+    - "AI生图"
+    - "ai作画"
+    - "ai绘图"
+  ai_video_generation:
+    - "ai视频生成"
+    - "ai生成视频"
+
+entity_policy:
+  individual: deny
+  enterprise: allow_with_review
